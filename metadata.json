@@ -1,0 +1,6 @@
+{
+  "name": "Rudra Campus",
+  "description": "Rudra Campus — Education consultancy, verified college discovery, course comparison, admission guidance, and personalised career counselling across India and abroad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
